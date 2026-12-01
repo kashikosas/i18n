@@ -42,6 +42,7 @@
   "edit-point-content": "Modifier la hauteur du point en cliquant sur la coche pour confirmer. Pour déplacer le point, utilisez l'outil de sélection. Ce point ne peut pas être supprimé.",
   "fixed-end": "Fixation murale",
   "free-end": "Bouchon",
+  "closed-end": "Extrémité fermée",
   "gate": "portillon",
   "general": "Général",
   "guardrail": "Garde-corps",
