@@ -93,6 +93,10 @@
   "microsoft-entra-tenant-id-required": "Die Microsoft Entra Mandanten-ID ist erforderlich, wenn die Microsoft-Anmeldung aktiviert ist.",
   "no-permission-org-authentication": "Nur Super-Admins können auf die Organisationsauthentifizierung zugreifen.",
 
+  "autosave": "Automatisches Speichern",
+  "autosave-enabled": "Nicht gespeicherte Eingaben behalten",
+  "autosave-description": "Verlässt ein Kunde diesen Konfigurator ohne zu speichern, werden seine Eingaben im Formular und in der Zeichnung behalten und beim nächsten Öffnen vorausgefüllt. Es wird keine Konfiguration angelegt; die Eingaben werden gelöscht, sobald die Konfiguration gespeichert oder in den Warenkorb gelegt wird, oder nach 30 Tagen.",
+
   "usage-notifications": "Nutzungsbenachrichtigungen",
   "usage-notifications-description": "Eine gesammelte E-Mail pro Zeitraum mit allen Nutzern dieses Konfigurators (geöffnet, gespeichert, aktualisiert, in den Warenkorb gelegt), den Kundendaten und dem Konfigurationspreis. Die Zeilen gehen an den Innendienst-Verkäufer des Kunden, an die Ersatzempfänger für Planer und Kunden ohne Verkäufer und immer an die unten genannten Empfänger.",
   "usage-notifications-enabled": "Nutzungsbenachrichtigungen aktivieren",
