@@ -45,6 +45,7 @@
   "edit-point-content": "Bearbeiten Sie die Höhe des Punkts, indem Sie zur Bestätigung auf das Häkchen klicken. Um den Punkt zu verschieben, verwenden Sie das Auswahlwerkzeug. Dieser Punkt kann nicht geändert werden. gelöscht.",
   "fixed-end": "Mit Wandhalter fixiert",
   "free-end": "Freies Ende mit Endkappe",
+  "closed-end": "Geschlossenes freies Ende",
   "gate": "Tür",
   "general": "Allgemein",
   "guardrail": "Geländer",
