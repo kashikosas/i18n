@@ -93,6 +93,10 @@
   "microsoft-entra-tenant-id-required": "L’ID de locataire Microsoft Entra est obligatoire lorsque la connexion Microsoft est activée.",
   "no-permission-org-authentication": "Seuls les super administrateurs peuvent accéder aux paramètres d’authentification de l’organisation.",
 
+  "autosave": "Sauvegarde automatique",
+  "autosave-enabled": "Conserver les saisies non enregistrées",
+  "autosave-description": "Lorsqu’un client quitte ce configurateur sans enregistrer, ses saisies dans le formulaire et le dessin sont conservées et préremplies à sa prochaine visite. Aucune configuration n’est créée ; les saisies sont supprimées dès que la configuration est enregistrée ou ajoutée au panier, ou après 30 jours.",
+
   "usage-notifications": "Notifications d’utilisation",
   "usage-notifications-description": "Un e-mail groupé par période listant qui a utilisé ce configurateur (ouvert, enregistré, mis à jour, ajouté au panier), avec les coordonnées du client et le prix de la configuration. Les lignes sont envoyées au commercial sédentaire du client, aux destinataires de repli pour les prescripteurs et les clients sans commercial, et toujours aux destinataires ci-dessous.",
   "usage-notifications-enabled": "Activer les notifications d’utilisation",
