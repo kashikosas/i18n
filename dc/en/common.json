@@ -361,10 +361,10 @@
   "attach-price": "Attach a price",
   "configuration-information": "Configuration information",
 
-  "work_in_progress": "Work in progress",
+  "work_in_progress": "In progress",
   "in_quote": "In quote",
   "validated": "Validated",
-  "in_cart": "In cart",
+  "in_cart": "In basket",
   "ordered": "Ordered",
 
   "delete-configuration": "Delete configuration",
@@ -424,6 +424,11 @@
   "configuration-event-added_to_cart": "Added into Cart",
   "configuration-event-ordered": "Ordered",
   "configuration-event-shared": "Shared",
+  "configuration-event-removed_from_cart": "Removed from basket",
+  "configuration-event-added_to_quote": "Added to quote",
+  "configuration-event-removed_from_quote": "Removed from quote",
+  "configuration-event-added_to_order": "Added to order",
+  "configuration-event-removed_from_order": "Removed from order",
 
   "configuration-client": "Client",
   "configuration-user": "User",
