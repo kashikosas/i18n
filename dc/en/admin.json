@@ -93,6 +93,10 @@
   "microsoft-entra-tenant-id-required": "Microsoft Entra tenant ID is required when Microsoft sign-in is enabled.",
   "no-permission-org-authentication": "Only super admins can access organisation authentication settings.",
 
+  "autosave": "Autosave",
+  "autosave-enabled": "Keep unsaved entries",
+  "autosave-description": "When a customer leaves this configurator without saving, their entries in the form and the drawing are kept and prefilled the next time they open it. No configuration is created; the entries are dropped once the configuration is saved or added to the cart, or after 30 days.",
+
   "usage-notifications": "Usage notifications",
   "usage-notifications-description": "One grouped email per period listing who used this configurator (opened, saved, updated, added to cart), with the customer’s details and the configuration price. Rows go to the customer’s commercial sédentaire, to the fallback recipients for prescripteurs and customers without one, and always to the recipients below.",
   "usage-notifications-enabled": "Enable usage notifications",
