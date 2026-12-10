@@ -90,6 +90,7 @@
   "failed-to-update-instance-quantity": "Failed to update instance quantity",
   "instance-quantity-updated-successfully": "Instance quantity updated",
   "reset-instance-quantity-to-one": "Reset to 1 instance",
+  "update-instance-quantity": "Update instance quantity",
   "add-to-selected-project": "Add to selected project",
   "add-to-new-project": "Add to new project",
   "add-to-new-project-description": "You will define the project details",

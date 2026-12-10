@@ -90,6 +90,7 @@
   "failed-to-update-instance-quantity": "Échec de la mise à jour de la quantité d'instances",
   "instance-quantity-updated-successfully": "Quantité d'instances mise à jour",
   "reset-instance-quantity-to-one": "Réinitialiser à 1 instance",
+  "update-instance-quantity": "Mettre à jour la quantité d'instances",
   "add-to-selected-project": "Ajouter au projet sélectionné",
   "add-to-new-project": "Ajouter à un nouveau projet",
   "add-to-new-project-description": "Définir les détails du projet",
