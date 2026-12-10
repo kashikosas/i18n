@@ -90,6 +90,7 @@
   "failed-to-update-instance-quantity": "Aktualisierung der Instanzenanzahl fehlgeschlagen",
   "instance-quantity-updated-successfully": "Instanzenanzahl aktualisiert",
   "reset-instance-quantity-to-one": "Auf 1 Instanz zurücksetzen",
+  "update-instance-quantity": "Instanzanzahl aktualisieren",
   "add-to-selected-project": "Zum ausgewählten Projekt hinzufügen",
   "add-to-new-project": "Zu neuem Projekt hinzufügen",
   "add-to-new-project-description": "Sie werden die Projektdetails definieren",
