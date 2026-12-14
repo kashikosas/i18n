@@ -497,5 +497,23 @@
   "guest-complete-profile": "Bitte vervollständigen Sie Ihre Angaben, um fortzufahren.",
   "change-profile": "Profil ändern",
   "guest-profile-updated": "Ihre Angaben wurden aktualisiert.",
-  "guest-back-to-sign-in": "Zurück zur Anmeldung"
+  "guest-back-to-sign-in": "Zurück zur Anmeldung",
+
+  "comments": "Kommentare",
+  "comments-project": "Projektkommentare",
+  "comments-configuration": "Kommentare zur Konfiguration",
+  "comments-empty": "Noch keine Kommentare.",
+  "comments-placeholder": "Kommentar schreiben",
+  "comments-reply-placeholder": "Antwort schreiben",
+  "comments-reply": "Antworten",
+  "comments-edit": "Bearbeiten",
+  "comments-edited": "bearbeitet",
+  "comments-deleted": "Dieser Kommentar wurde gelöscht.",
+  "comments-delete-title": "Kommentar löschen",
+  "comments-delete-confirm": "Möchten Sie diesen Kommentar löschen?",
+  "comments-old-version": "Dies ist eine ältere Version. Ihre Kommentare sind schreibgeschützt.",
+  "comments-save-first": "Speichern Sie die Konfiguration, um Kommentare hinzuzufügen.",
+  "comments-load-error": "Die Kommentare konnten nicht geladen werden.",
+  "comments-action-error": "Das hat nicht funktioniert. Bitte versuchen Sie es erneut.",
+  "comments-retry": "Erneut versuchen"
 }

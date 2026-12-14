@@ -502,5 +502,23 @@
   "guest-complete-profile": "Veuillez compléter vos informations pour continuer.",
   "change-profile": "Modifier le profil",
   "guest-profile-updated": "Vos informations ont été mises à jour.",
-  "guest-back-to-sign-in": "Retour à la connexion"
+  "guest-back-to-sign-in": "Retour à la connexion",
+
+  "comments": "Commentaires",
+  "comments-project": "Commentaires du projet",
+  "comments-configuration": "Commentaires de la configuration",
+  "comments-empty": "Aucun commentaire pour le moment.",
+  "comments-placeholder": "Écrire un commentaire",
+  "comments-reply-placeholder": "Écrire une réponse",
+  "comments-reply": "Répondre",
+  "comments-edit": "Modifier",
+  "comments-edited": "modifié",
+  "comments-deleted": "Ce commentaire a été supprimé.",
+  "comments-delete-title": "Supprimer le commentaire",
+  "comments-delete-confirm": "Voulez-vous supprimer ce commentaire ?",
+  "comments-old-version": "Ceci est une ancienne version. Ses commentaires sont en lecture seule.",
+  "comments-save-first": "Enregistrez la configuration pour ajouter des commentaires.",
+  "comments-load-error": "Les commentaires n'ont pas pu être chargés.",
+  "comments-action-error": "Cela n'a pas fonctionné. Veuillez réessayer.",
+  "comments-retry": "Réessayer"
 }
