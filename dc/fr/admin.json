@@ -93,6 +93,10 @@
   "microsoft-entra-tenant-id-required": "L’ID de locataire Microsoft Entra est obligatoire lorsque la connexion Microsoft est activée.",
   "no-permission-org-authentication": "Seuls les super administrateurs peuvent accéder aux paramètres d’authentification de l’organisation.",
 
+  "autosave": "Sauvegarde automatique",
+  "autosave-enabled": "Conserver les saisies non enregistrées",
+  "autosave-description": "Lorsqu’un client quitte ce configurateur sans enregistrer, ses saisies dans le formulaire et le dessin sont conservées et préremplies à sa prochaine visite. Aucune configuration n’est créée ; les saisies sont supprimées dès que la configuration est enregistrée ou ajoutée au panier, ou après 30 jours.",
+
   "footer-powered": "Propulsé par Jikannai<sup>&reg</sup>, un logiciel développé par Kashiko SAS",
   "footer-copyright": "&copy;Kashiko SAS {{year}}",
   "legal-notice": "Mentions légales",
