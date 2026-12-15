@@ -362,11 +362,11 @@
   "attach-price": "Fixez un prix",
   "configuration-information": "Informations de configuration",
 
-  "work_in_progress": "Configuration en cours",
-  "in_quote": "Configuration dans un devis",
+  "work_in_progress": "En cours",
+  "in_quote": "Dans un devis",
   "validated": "Configuration validée",
-  "in_cart": "Configuration dans le panier",
-  "ordered": "Configuration commandée",
+  "in_cart": "Dans le panier",
+  "ordered": "Commandée",
 
   "delete-configuration": "Supprimer la configuration",
   "confirm-delete-single-configuration": "Êtes-vous sûr de vouloir supprimer cette configuration?<br>Cela supprimera la configuration pour tous les utilisateurs et ne pourra pas être annulé.",
@@ -425,6 +425,11 @@
   "configuration-event-added_to_cart": "Ajouté au panier",
   "configuration-event-ordered": "Commandé",
   "configuration-event-shared": "Partagé",
+  "configuration-event-removed_from_cart": "Retiré du panier",
+  "configuration-event-added_to_quote": "Ajouté au devis",
+  "configuration-event-removed_from_quote": "Retiré du devis",
+  "configuration-event-added_to_order": "Ajouté à la commande",
+  "configuration-event-removed_from_order": "Retiré de la commande",
 
   "configuration-client": "Client",
   "configuration-user": "Utilisateur",
